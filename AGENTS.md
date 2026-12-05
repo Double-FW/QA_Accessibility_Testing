@@ -114,3 +114,7 @@ For reporting-related work, start with [Reporting/README.md](Reporting/README.md
 Use the persona, context and age-projection guides for their respective questions. Preserve unknown prevalence and overlapping profiles; keep privacy cross-cutting; do not fabricate customer satisfaction from simulated personas. Keep legal applicability and conformance, actual customer outcomes and modelled business opportunity distinct. Follow the research protocol and existing safeguards before any live study.
 
 Strongly recommend owned project-system tickets and monthly backlog reporting. Write tickets or configure recurring jobs only when authorised and available; otherwise provide drafts. A reporting plan is not a configured integration, a scheduled report, a regulatory submission or evidence of a verified fix.
+
+## Agentic experience
+
+For delegated actions, affected people, recovery and comparable outcomes within accessibility test planning, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. For an agentic journey, select relevant LGIR+S criteria alongside applicable QA tests. Record actual product evidence, untested areas and participant research separately, preserving canonical QA identities and coverage classifications. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
