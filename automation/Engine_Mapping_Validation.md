@@ -2,6 +2,8 @@
 
 Use this register when choosing rules for IBM Equal Access, Siteimprove Alfa, QualWeb or HTML_CodeSniffer. The [candidate matrix](WCAG_2.2_Engine_Candidates.md) lists broader relationships to investigate by WCAG 2.2 criterion. This register describes the narrower assertions observed on known fixtures.
 
+For headings, lists, tables and inline language, see the [structure and language validation](Engine_Structure_Validation.md).
+
 ## Fixture-qualified mappings
 
 Each listed rule detected the failing assertion and returned a passing result or emitted no corresponding error on its passing counterpart. HTML_CodeSniffer is an issue reporter, so an absent error is recorded as **no corresponding error**. Qualification applies to the specific assertion, version and fixture conditions below. Each rule contributes partial evidence for the canonical outcome and WCAG criterion.

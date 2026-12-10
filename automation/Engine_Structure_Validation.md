@@ -1,0 +1,30 @@
+# Validating structure and language across accessibility engines
+
+This follow-up to the [alternative engine mapping validation](Engine_Mapping_Validation.md) adds 21 pass, fail and target-absent states. It covers headings, heading hierarchy, native and ARIA lists, table header presence, table header references and inline language tags. Use the results for the named assertions. The broader [WCAG 2.2 matrix](WCAG_2.2_Engine_Candidates.md) still lists candidates.
+
+## What the engines distinguished
+
+| Fixture and assertion | Native rule outcomes that distinguished the fixtures | Canonical test and remaining work |
+| --- | --- | --- |
+| **Heading has a name.** A named `h1` versus an empty `h1`. | Alfa [`SIA-R64`](https://alfa.siteimprove.com/rules/sia-r64) and QualWeb `QW-ACT-R35` ([ACT ffd0e9](https://www.w3.org/WAI/standards-guidelines/act/rules/ffd0e9/)) passed and failed as expected. HTML_CodeSniffer emitted an error under `WCAG2AA.Principle1.Guideline1_3.1_3_1.H42.2`. IBM `heading_content_exists` emitted a recommendation. | **CTL-057**, Heading Text Is Descriptive. A non-empty name supplies supporting evidence. Read the heading in context to assess [2.4.6](https://www.w3.org/TR/WCAG22/#headings-and-labels). |
+| **ARIA list item has its required context.** An explicit `role="listitem"` inside and outside `role="list"`. | Alfa [`SIA-R42`](https://alfa.siteimprove.com/rules/sia-r42) and QualWeb `QW-ACT-R33` ([ACT ff89c9](https://www.w3.org/WAI/standards-guidelines/act/rules/ff89c9/)) passed and failed as expected. | **CTL-063**, Related Thematic Items Use List Semantics, [1.3.1](https://www.w3.org/TR/WCAG22/#info-and-relationships). Check the actual grouping, nesting and reading sequence. Retest native HTML lists separately. |
+| **Data table contains a header cell.** A table with a `th` versus the same table with that row marked up using a `td`. | IBM `table_headers_exists` returned a pass for the first and a violation for the second. | **CTL-066**, Data Tables Include Header Cells, [1.3.1](https://www.w3.org/TR/WCAG22/#info-and-relationships). Check whether the table conveys tabular data and whether every relevant data cell has the right header. |
+| **A table header reference resolves.** A `td` whose `headers` value references the existing `th` versus one that references a missing ID. | IBM `table_headers_ref_valid`, Alfa [`SIA-R45`](https://alfa.siteimprove.com/rules/sia-r45), QualWeb `QW-ACT-R36` ([ACT a25f45](https://www.w3.org/WAI/standards-guidelines/act/rules/a25f45/)) and HTML_CodeSniffer `WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr` differentiated the two cases. | **CTL-066** companion check, [1.3.1](https://www.w3.org/TR/WCAG22/#info-and-relationships). Confirm that the resolved header is the correct one. The fixture exercises a missing ID. |
+| **An inline language tag is valid.** A French phrase with `lang="fr"` versus the same phrase with `lang="zzzz_123"`. | IBM `element_lang_valid`, Alfa [`SIA-R7`](https://alfa.siteimprove.com/rules/sia-r7), QualWeb `QW-ACT-R22` ([ACT de46e4](https://www.w3.org/WAI/standards-guidelines/act/rules/de46e4/)) and HTML_CodeSniffer `WCAG2AA.Principle3.Guideline3_1.3_1_2.H58.1.Lang` differentiated valid and invalid tags. | **CTL-042**, Inline Language Changes Marked, [3.1.2](https://www.w3.org/TR/WCAG22/#language-of-parts). Review whether passages needing a language change have one and whether the tag describes the actual language. |
+
+For HTML_CodeSniffer the corrected fixture emitted no corresponding error. IBM’s empty-heading recommendation retains its native classification. The rules above provide evidence for distinct assertions within the named tests.
+
+## Findings that need interpretation
+
+- **Heading hierarchy.** HTML_CodeSniffer emitted the `G141` warning for the jump from `h1` to `h4`. IBM’s selected heading rules and QualWeb’s heading-name rule passed both variants. No Alfa hierarchy rule was selected. Review the document’s hierarchy under **CTL-056**. A mechanical level jump prompts review of the content structure.
+- **Native lists.** IBM `list_structure_proper` raised a potential recommendation for the orphaned `li`. Alfa’s ARIA context rule returned inapplicable for the orphan, and QualWeb’s corresponding rule returned inapplicable on both native list fixtures. Use the native HTML result and the relevant manual procedure when reviewing **CTL-063**.
+- **Missing table headers.** Alfa `SIA-R46` and `SIA-R76` and QualWeb `QW-ACT-R39` returned inapplicable without any `th` to inspect. HTML_CodeSniffer reported `H39.3.LayoutTable` on the headerless data table. Its message uses a layout-table classification, so it was excluded as evidence of header presence. Inspect the table’s purpose and header presence separately.
+- **Inline language.** HTML_CodeSniffer emitted a general `H58` notice on all three states. The invalid-tag error is a separate message. Run a content review for missing or mismatched language declarations.
+
+## Reproduce the observations
+
+Serve the [structure and language fixture](fixtures/engine-structure.html) over HTTP. Use topics `heading`, `hierarchy`, `list`, `aria-list`, `table-header`, `table-reference` and `inline-language`, each with `case=pass`, `case=fail` and `case=inapplicable`. For example, append `?topic=table-reference&case=fail`. The inapplicable variant removes the selected target. Engines may still report page-level notices.
+
+The run used Chromium 158.0.8127.0 on 10 December 2026. The Playwright viewport was 320 × 800 CSS pixels. IBM accessibility-checker 4.0.35 used `IBM_Accessibility` with archive 4.0.27. Alfa used rules and ACT 0.121.0 with Playwright adapter 0.84.5 and no human oracle. QualWeb used core 0.10.0 with ACT module 0.8.6. HTML_CodeSniffer 2.5.1 used `WCAG2AA`.
+
+See the [selected native observations](engine-structure-observations.json) and [canonical relationship register at the baseline revision](https://github.com/Double-FW/QA_Accessibility_Testing/blob/9fb85efce699259a6946c6bb837a48abf9f92925/Canonical_WCAG_AA_Relationship_Register.md).
