@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility engine pilot fixture</title>
+<style>
+  body { margin: 1rem; font: 1rem/1.5 system-ui, sans-serif; }
+  button, input { font: inherit; }
+  :focus-visible { outline: 3px solid #174795; outline-offset: 3px; }
+  [data-case="fail"] #focus:focus-visible { outline: none; }
+  #card { box-sizing: border-box; max-width: 100%; padding: 1rem; border: 1px solid; }
+  [data-case="fail"] #card { width: 42rem; max-width: none; }
+</style>
+<main>
+  <h1>Accessibility engine pilot fixture</h1>
+  <p id="fixture-state"></p>
+  <section id="fixture" aria-label="Test case"></section>
+</main>
+<script>
+  const params = new URLSearchParams(location.search);
+  const topic = params.get('topic');
+  const variant = params.get('case');
+  const fixture = document.querySelector('#fixture');
+  const knownTopic = ['name', 'keyboard', 'focus', 'error', 'reflow'].includes(topic);
+  const knownVariant = ['pass', 'fail', 'inapplicable'].includes(variant);
+
+  if (!knownTopic || !knownVariant) {
+    document.querySelector('#fixture-state').textContent =
+      'Choose a topic and case. For example, append ?topic=name&case=fail to the URL.';
+  } else {
+    document.body.dataset.case = variant;
+    document.querySelector('#fixture-state').textContent = topic + ' / ' + variant;
+
+    if (variant === 'inapplicable') {
+      fixture.textContent = 'This sample has no target for the selected test.';
+    } else if (topic === 'name') {
+      fixture.innerHTML = variant === 'fail'
+        ? '<button id="target"><span aria-hidden="true">+</span></button>'
+        : '<button id="target">Add item</button>';
+    } else if (topic === 'keyboard') {
+      fixture.innerHTML = '<button id="entry">Before</button> ' +
+        '<button id="trap">Inside</button> <button id="exit">After</button>';
+
+      if (variant === 'fail') {
+        document.querySelector('#trap').addEventListener('keydown', event => {
+          if (event.key === 'Tab') event.preventDefault();
+        });
+      }
+    } else if (topic === 'focus') {
+      fixture.innerHTML = '<button id="focus">Continue</button>';
+    } else if (topic === 'error') {
+      fixture.innerHTML = '<form novalidate><label for="email">Email</label> ' +
+        '<input id="email" type="email" required autocomplete="email"> ' +
+        '<button type="submit">Submit</button><p id="message"' +
+        (variant === 'pass' ? ' role="status"' : '') + '></p></form>';
+
+      fixture.querySelector('form').addEventListener('submit', event => {
+        event.preventDefault();
+        const email = document.querySelector('#email');
+        const message = document.querySelector('#message');
+        if (email.validity.valid) return;
+        message.textContent = variant === 'pass' ? 'Enter an email address.' : 'Invalid input.';
+        if (variant === 'pass') {
+          email.setAttribute('aria-invalid', 'true');
+          email.setAttribute('aria-describedby', 'message');
+        }
+        fixture.dataset.submitted = 'true';
+      });
+    } else {
+      fixture.innerHTML = '<div id="card">The summary card must fit at a narrow viewport.</div>';
+    }
+  }
+</script>
+</html>

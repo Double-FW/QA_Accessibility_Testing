@@ -256,6 +256,10 @@ resources:
 
 ---
 
+### Web accessibility engine alternatives
+
+For BrowserStack projects, use the [Spectra rule catalogue](automation/Spectra_Rule_Catalogue.md), [WCAG 2.2 candidate matrix](automation/WCAG_2.2_Spectra_Candidates.md) and [pilot with remediation and retests](automation/Spectra_Pilot.md). For other tools, use the [engine comparison pilot](automation/Engine_Comparison_Pilot.md) and [alternative engine candidate matrix](automation/WCAG_2.2_Engine_Candidates.md) alongside the existing automated-to-manual cross-reference. The catalogue and matrices support test planning. Use the canonical tests and relationship register to decide which user outcomes still need evidence.
+
 ## 5. Use-by-task routing
 
 ```yaml

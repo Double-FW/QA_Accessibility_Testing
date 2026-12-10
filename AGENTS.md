@@ -33,6 +33,10 @@ For tasks involving this knowledge base:
 - Preserve traceability and avoid duplicating authoritative content when a concise link to its source is sufficient.
 - Report files changed, the substance of the changes, and any checks actually performed. If no check was run, say so.
 
+## Selecting a web accessibility engine
+
+For Spectra for Web, load the [public rule catalogue](automation/Spectra_Rule_Catalogue.md), the [WCAG 2.2 candidate matrix](automation/WCAG_2.2_Spectra_Candidates.md) and the [pilot](automation/Spectra_Pilot.md) as automation references. For other engines, start from the [comparison pilot](automation/Engine_Comparison_Pilot.md) and [alternative engine candidate matrix](automation/WCAG_2.2_Engine_Candidates.md) and qualify any proposed relationship using the automated-to-manual cross-reference. Keep the native rule ID, detected assertion, version, effective profile, observed state and required human follow-up with the result. A documented or unverified mapping cannot be used as evidence that a product check ran.
+
 ## QA planning and execution
 
 ### Before testing

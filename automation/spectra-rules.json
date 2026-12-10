@@ -1,0 +1,663 @@
+{
+  "schema_version": 1,
+  "web_documentation_snapshot": "2026-12-10",
+  "engine_version": "varies by rule and run",
+  "standards": {
+    "1.1.1": {
+      "title": "Non-text Content",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#non-text-content"
+    },
+    "1.2.1": {
+      "title": "Audio-only and Video-only (Prerecorded)",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#audio-only-and-video-only-prerecorded"
+    },
+    "1.2.2": {
+      "title": "Captions (Prerecorded)",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#captions-prerecorded"
+    },
+    "1.2.3": {
+      "title": "Audio Description or Media Alternative (Prerecorded)",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#audio-description-or-media-alternative-prerecorded"
+    },
+    "1.2.4": {
+      "title": "Captions (Live)",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#captions-live"
+    },
+    "1.2.5": {
+      "title": "Audio Description (Prerecorded)",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#audio-description-prerecorded"
+    },
+    "1.2.6": {
+      "title": "Sign Language (Prerecorded)",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#sign-language-prerecorded"
+    },
+    "1.2.7": {
+      "title": "Extended Audio Description (Prerecorded)",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#extended-audio-description-prerecorded"
+    },
+    "1.2.8": {
+      "title": "Media Alternative (Prerecorded)",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#media-alternative-prerecorded"
+    },
+    "1.2.9": {
+      "title": "Audio-only (Live)",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#audio-only-live"
+    },
+    "1.3.1": {
+      "title": "Info and Relationships",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#info-and-relationships"
+    },
+    "1.3.2": {
+      "title": "Meaningful Sequence",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#meaningful-sequence"
+    },
+    "1.3.3": {
+      "title": "Sensory Characteristics",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#sensory-characteristics"
+    },
+    "1.3.4": {
+      "title": "Orientation",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#orientation"
+    },
+    "1.3.5": {
+      "title": "Identify Input Purpose",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#identify-input-purpose"
+    },
+    "1.3.6": {
+      "title": "Identify Purpose",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#identify-purpose"
+    },
+    "1.4.1": {
+      "title": "Use of Color",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#use-of-color"
+    },
+    "1.4.2": {
+      "title": "Audio Control",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#audio-control"
+    },
+    "1.4.3": {
+      "title": "Contrast (Minimum)",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#contrast-minimum"
+    },
+    "1.4.4": {
+      "title": "Resize Text",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#resize-text"
+    },
+    "1.4.5": {
+      "title": "Images of Text",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#images-of-text"
+    },
+    "1.4.6": {
+      "title": "Contrast (Enhanced)",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#contrast-enhanced"
+    },
+    "1.4.7": {
+      "title": "Low or No Background Audio",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#low-or-no-background-audio"
+    },
+    "1.4.8": {
+      "title": "Visual Presentation",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#visual-presentation"
+    },
+    "1.4.9": {
+      "title": "Images of Text (No Exception)",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#images-of-text-no-exception"
+    },
+    "1.4.10": {
+      "title": "Reflow",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#reflow"
+    },
+    "1.4.11": {
+      "title": "Non-text Contrast",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#non-text-contrast"
+    },
+    "1.4.12": {
+      "title": "Text Spacing",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#text-spacing"
+    },
+    "1.4.13": {
+      "title": "Content on Hover or Focus",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#content-on-hover-or-focus"
+    },
+    "2.1.1": {
+      "title": "Keyboard",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#keyboard"
+    },
+    "2.1.2": {
+      "title": "No Keyboard Trap",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#no-keyboard-trap"
+    },
+    "2.1.3": {
+      "title": "Keyboard (No Exception)",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#keyboard-no-exception"
+    },
+    "2.1.4": {
+      "title": "Character Key Shortcuts",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#character-key-shortcuts"
+    },
+    "2.2.1": {
+      "title": "Timing Adjustable",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#timing-adjustable"
+    },
+    "2.2.2": {
+      "title": "Pause, Stop, Hide",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#pause-stop-hide"
+    },
+    "2.2.3": {
+      "title": "No Timing",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#no-timing"
+    },
+    "2.2.4": {
+      "title": "Interruptions",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#interruptions"
+    },
+    "2.2.5": {
+      "title": "Re-authenticating",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#re-authenticating"
+    },
+    "2.2.6": {
+      "title": "Timeouts",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#timeouts"
+    },
+    "2.3.1": {
+      "title": "Three Flashes or Below Threshold",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#three-flashes-or-below-threshold"
+    },
+    "2.3.2": {
+      "title": "Three Flashes",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#three-flashes"
+    },
+    "2.3.3": {
+      "title": "Animation from Interactions",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#animation-from-interactions"
+    },
+    "2.4.1": {
+      "title": "Bypass Blocks",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#bypass-blocks"
+    },
+    "2.4.2": {
+      "title": "Page Titled",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#page-titled"
+    },
+    "2.4.3": {
+      "title": "Focus Order",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#focus-order"
+    },
+    "2.4.4": {
+      "title": "Link Purpose (In Context)",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#link-purpose-in-context"
+    },
+    "2.4.5": {
+      "title": "Multiple Ways",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#multiple-ways"
+    },
+    "2.4.6": {
+      "title": "Headings and Labels",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#headings-and-labels"
+    },
+    "2.4.7": {
+      "title": "Focus Visible",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#focus-visible"
+    },
+    "2.4.8": {
+      "title": "Location",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#location"
+    },
+    "2.4.9": {
+      "title": "Link Purpose (Link Only)",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#link-purpose-link-only"
+    },
+    "2.4.10": {
+      "title": "Section Headings",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#section-headings"
+    },
+    "2.4.11": {
+      "title": "Focus Not Obscured (Minimum)",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#focus-not-obscured-minimum"
+    },
+    "2.4.12": {
+      "title": "Focus Not Obscured (Enhanced)",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#focus-not-obscured-enhanced"
+    },
+    "2.4.13": {
+      "title": "Focus Appearance",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#focus-appearance"
+    },
+    "2.5.1": {
+      "title": "Pointer Gestures",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#pointer-gestures"
+    },
+    "2.5.2": {
+      "title": "Pointer Cancellation",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#pointer-cancellation"
+    },
+    "2.5.3": {
+      "title": "Label in Name",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#label-in-name"
+    },
+    "2.5.4": {
+      "title": "Motion Actuation",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#motion-actuation"
+    },
+    "2.5.5": {
+      "title": "Target Size (Enhanced)",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#target-size-enhanced"
+    },
+    "2.5.6": {
+      "title": "Concurrent Input Mechanisms",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#concurrent-input-mechanisms"
+    },
+    "2.5.7": {
+      "title": "Dragging Movements",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#dragging-movements"
+    },
+    "2.5.8": {
+      "title": "Target Size (Minimum)",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#target-size-minimum"
+    },
+    "3.1.1": {
+      "title": "Language of Page",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#language-of-page"
+    },
+    "3.1.2": {
+      "title": "Language of Parts",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#language-of-parts"
+    },
+    "3.1.3": {
+      "title": "Unusual Words",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#unusual-words"
+    },
+    "3.1.4": {
+      "title": "Abbreviations",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#abbreviations"
+    },
+    "3.1.5": {
+      "title": "Reading Level",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#reading-level"
+    },
+    "3.1.6": {
+      "title": "Pronunciation",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#pronunciation"
+    },
+    "3.2.1": {
+      "title": "On Focus",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#on-focus"
+    },
+    "3.2.2": {
+      "title": "On Input",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#on-input"
+    },
+    "3.2.3": {
+      "title": "Consistent Navigation",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#consistent-navigation"
+    },
+    "3.2.4": {
+      "title": "Consistent Identification",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#consistent-identification"
+    },
+    "3.2.5": {
+      "title": "Change on Request",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#change-on-request"
+    },
+    "3.2.6": {
+      "title": "Consistent Help",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#consistent-help"
+    },
+    "3.3.1": {
+      "title": "Error Identification",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#error-identification"
+    },
+    "3.3.2": {
+      "title": "Labels or Instructions",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#labels-or-instructions"
+    },
+    "3.3.3": {
+      "title": "Error Suggestion",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#error-suggestion"
+    },
+    "3.3.4": {
+      "title": "Error Prevention (Legal, Financial, Data)",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#error-prevention-legal-financial-data"
+    },
+    "3.3.5": {
+      "title": "Help",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#help"
+    },
+    "3.3.6": {
+      "title": "Error Prevention (All)",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#error-prevention-all"
+    },
+    "3.3.7": {
+      "title": "Redundant Entry",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#redundant-entry"
+    },
+    "3.3.8": {
+      "title": "Accessible Authentication (Minimum)",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#accessible-authentication-minimum"
+    },
+    "3.3.9": {
+      "title": "Accessible Authentication (Enhanced)",
+      "level": "AAA",
+      "url": "https://www.w3.org/TR/WCAG22/#accessible-authentication-enhanced"
+    },
+    "4.1.1": {
+      "title": "Parsing (Obsolete and removed)",
+      "level": "removed",
+      "url": "https://www.w3.org/TR/WCAG22/#parsing"
+    },
+    "4.1.2": {
+      "title": "Name, Role, Value",
+      "level": "A",
+      "url": "https://www.w3.org/TR/WCAG22/#name-role-value"
+    },
+    "4.1.3": {
+      "title": "Status Messages",
+      "level": "AA",
+      "url": "https://www.w3.org/TR/WCAG22/#status-messages"
+    }
+  },
+  "rules": [
+    {"id":"accessible-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/accessible-name","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":["G108"],"aria_attributes":["aria-labelledby"]},
+    {"id":"accessible-name-carousel","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/accessible-name-carousel","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":["G108"],"aria_attributes":["aria-labelledby"]},
+    {"id":"area-alt","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/area-alt","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.4.4","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-allowed-attr","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-allowed-attr","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[],"pilot":{"canonical_test":"CTL-161","wcag":["4.1.2"],"description":"Checks whether ARIA attributes are permitted for the element and its role. It can identify an invalid expanded-state attribute on a disclosure. The check supplies no observation of the state changing.","remediation":"Use a native element where it meets the need. Check the retained role and ARIA attributes against ARIA in HTML, and remove unsupported attributes.","retest":"Inspect the exposed role, name, states and values. Exercise the component in each state and check the output with assistive technology.","fixture":null,"other_sources":["https://www.w3.org/TR/html-aria/"],"status":"unverified"}},
+    {"id":"aria-braille-equivalent","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-braille-equivalent","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":["aria-braillelabel","aria-brailleroledescription"]},
+    {"id":"aria-command-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-command-name","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.4.6","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-conditional-attr","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-conditional-attr","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":["aria-checked"]},
+    {"id":"aria-deprecated-role","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-deprecated-role","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-disabled","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-disabled","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":["ARIA5"],"aria_attributes":[]},
+    {"id":"aria-expandable-region","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-expandable-region","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-hidden-body","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-hidden-body","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-hidden-focus","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-hidden-focus","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.4.3","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-input-field-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-input-field-name","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-meter-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-meter-name","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-progressbar-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-progressbar-name","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-prohibited-attr","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-prohibited-attr","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-required","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-required","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["3.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-required-attr","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-required-attr","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-required-children","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-required-children","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-required-parent","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-required-parent","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-roles","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-roles","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-tab-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-tab-name","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-toggle-field-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-toggle-field-name","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-tooltip-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-tooltip-name","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-valid-attr-value","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-valid-attr-value","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-valid-attr","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-valid-attr","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"blink","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/blink","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.2.2"],"techniques":["F47"],"aria_attributes":[]},
+    {"id":"breadcrumb-aria-current","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/breadcrumb-aria-current","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"breadcrumb-label","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/breadcrumb-label","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.1.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"breadcrumb-landmark","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/breadcrumb-landmark","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1","2.4.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"button-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/button-name","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[],"pilot":{"canonical_test":"CTL-071","wcag":["4.1.2"],"description":"Checks for a computed name on applicable buttons.","remediation":"Prefer a native button with descriptive text. For an icon-only button, give the button a name that communicates the action and hide the decorative icon from assistive technologies.","retest":"Inspect the computed name in the browser and operate the control by keyboard. Check that similar buttons remain distinguishable in context.","fixture":"name","other_sources":[],"status":"unverified"}},
+    {"id":"bypass","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/bypass","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.4.1"],"techniques":["G1"],"aria_attributes":[]},
+    {"id":"bypass-blocks-skip-links","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/bypass-blocks-skip-links","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":["G1"],"aria_attributes":[]},
+    {"id":"carousel-region","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/carousel-region","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.4.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"color-contrast","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/color-contrast","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.4.3"],"techniques":[],"aria_attributes":[]},
+    {"id":"consistent-identification-links","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/consistent-identification-links","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["3.2.4"],"techniques":["G197"],"aria_attributes":[]},
+    {"id":"consistent-navigation-layout","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/consistent-navigation-layout","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["3.2.3"],"techniques":[],"aria_attributes":[]},
+    {"id":"consistent-navigation-relative-order","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/consistent-navigation-relative-order","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["3.2.3"],"techniques":["G61"],"aria_attributes":[]},
+    {"id":"contentinfo-landmark","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/contentinfo-landmark","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1","2.4.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"css-orientation-lock","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/css-orientation-lock","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.4"],"techniques":[],"aria_attributes":[]},
+    {"id":"decorative-image","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/decorative-image","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.1.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"definition-list","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/definition-list","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"distinguishable-link","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/distinguishable-link","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":["F73","G182","G183"],"aria_attributes":[]},
+    {"id":"dlitem","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/dlitem","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"document-title","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/document-title","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.4.2"],"techniques":["G88"],"aria_attributes":[]},
+    {"id":"dragging-movements-slider","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/dragging-movements-slider","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.5.7"],"techniques":[],"aria_attributes":[]},
+    {"id":"duplicate-id-aria","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/duplicate-id-aria","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"fieldset-missing-legend","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/fieldset-missing-legend","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":["H71"],"aria_attributes":[]},
+    {"id":"form-field-multiple-labels","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/form-field-multiple-labels","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["3.3.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"frame-focusable-content","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/frame-focusable-content","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.1.1","2.1.3"],"techniques":[],"aria_attributes":[]},
+    {"id":"frame-title","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/frame-title","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":["H64"],"aria_attributes":[]},
+    {"id":"frame-title-unique","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/frame-title-unique","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":["H64"],"aria_attributes":[]},
+    {"id":"html-has-lang","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/html-has-lang","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["3.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"html-lang-valid","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/html-lang-valid","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["3.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"html-xml-lang-mismatch","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/html-xml-lang-mismatch","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["3.1.1"],"techniques":["H57"],"aria_attributes":[]},
+    {"id":"image-alt","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/image-alt","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"image-alt-ai","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/image-alt-ai","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"incorrect-heading-ai","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/incorrect-heading-ai","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"input-button-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/input-button-name","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"input-image-alt","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/input-image-alt","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.1.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"keyboard-accessible-role","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/keyboard-accessible-role","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.1.1"],"techniques":["G202"],"aria_attributes":[]},
+    {"id":"keyboard-interactive","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/keyboard-interactive","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.1.1"],"techniques":["G202"],"aria_attributes":[]},
+    {"id":"keyboard-menu","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/keyboard-menu","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.1.1"],"techniques":["G202"],"aria_attributes":[]},
+    {"id":"label","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/label","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"label-orphaned","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/label-orphaned","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":["G131"],"aria_attributes":[]},
+    {"id":"label-empty","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/label-empty","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":["G131"],"aria_attributes":[]},
+    {"id":"link-in-text-block","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/link-in-text-block","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.4.1"],"techniques":["F73","G182","G183"],"aria_attributes":[]},
+    {"id":"link-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/link-name","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":["G91","H30"],"aria_attributes":[]},
+    {"id":"link-purpose","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/link-purpose","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.4.4","2.4.9"],"techniques":["ARIA8","G53","H78"],"aria_attributes":[]},
+    {"id":"list","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/list","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"listitem","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/listitem","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"marquee","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/marquee","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.2.2","2.3.3"],"techniques":[],"aria_attributes":[]},
+    {"id":"meaningful-alt-text","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/meaningful-alt-text","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"meaningful-alt-text-ai","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/meaningful-alt-text-ai","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"menu-expand","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/menu-expand","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":["ARIA5"],"aria_attributes":[]},
+    {"id":"menu-landmark","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/menu-landmark","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1","2.4.1"],"techniques":["H101"],"aria_attributes":[]},
+    {"id":"menu-popup","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/menu-popup","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":["aria-haspopup"]},
+    {"id":"meta-refresh","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/meta-refresh","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.2.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"meta-viewport","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/meta-viewport","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.4.4"],"techniques":[],"aria_attributes":[]},
+    {"id":"meaningful-sequence-focus-order","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/meaningful-sequence-focus-order","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.2"],"techniques":["C27"],"aria_attributes":[]},
+    {"id":"missing-audio-transcript","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/missing-audio-transcript","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.2.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"missing-fieldset","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/missing-fieldset","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":["H71"],"aria_attributes":[]},
+    {"id":"missing-heading","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/missing-heading","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":["G141"],"aria_attributes":[]},
+    {"id":"missing-heading-ai","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/missing-heading-ai","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"missing-lang-attribute","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/missing-lang-attribute","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["3.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"missing-long-alt","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/missing-long-alt","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"missing-text-description","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/missing-text-description","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.2.3"],"techniques":[],"aria_attributes":[]},
+    {"id":"nested-interactive","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/nested-interactive","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"non-text-control-contrast","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/non-text-control-contrast","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.4.11"],"techniques":[],"aria_attributes":[]},
+    {"id":"no-autoplay-audio","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/no-autoplay-audio","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.4.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"no-visible-label","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/no-visible-label","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["3.3.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"object-alt","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/object-alt","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"pause-moving-content","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/pause-moving-content","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.2.2"],"techniques":["G4"],"aria_attributes":[]},
+    {"id":"p-as-heading","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/p-as-heading","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":["G141"],"aria_attributes":[]},
+    {"id":"placeholder-as-label","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/placeholder-as-label","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1","3.3.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"pointer-gestures-carousel","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/pointer-gestures-carousel","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.5.1","2.5.7"],"techniques":[],"aria_attributes":[]},
+    {"id":"resize-2x-zoom","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/resize-2x-zoom","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":[],"aria_attributes":[]},
+    {"id":"role-img-alt","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/role-img-alt","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.1.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"role-required","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/role-required","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":["G108","H91"],"aria_attributes":[]},
+    {"id":"role-required-carousel","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/role-required-carousel","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":[],"aria_attributes":[]},
+    {"id":"role-required-menu","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/role-required-menu","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":[],"techniques":[],"aria_attributes":[]},
+    {"id":"scrollable-region-focusable","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/scrollable-region-focusable","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["2.1.1","2.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"search-landmark","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/search-landmark","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1","2.4.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"select-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/select-name","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"server-side-image-map","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/server-side-image-map","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.1.1","2.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"summary-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/summary-name","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"svg-img-alt","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/svg-img-alt","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.1.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"table-fake-caption","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/table-fake-caption","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"td-has-header","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/td-has-header","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"td-headers-attr","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/td-headers-attr","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"text-in-images","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/text-in-images","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.4.5"],"techniques":["C30"],"aria_attributes":[]},
+    {"id":"th-has-data-cells","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/th-has-data-cells","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"unnecessary-list","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/unnecessary-list","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"valid-lang","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/valid-lang","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["3.1.1","3.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"video-caption","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/video-caption","categories":["WCAG 2.0 Level A and AA rules"],"publisher_wcag":["1.2.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"autocomplete-valid","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/autocomplete-valid","categories":["WCAG 2.1 Level A and AA rules"],"publisher_wcag":[],"techniques":[],"aria_attributes":[]},
+    {"id":"avoid-inline-spacing","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/avoid-inline-spacing","categories":["WCAG 2.1 Level A and AA rules"],"publisher_wcag":["1.4.12"],"techniques":[],"aria_attributes":[]},
+    {"id":"label-content-name-mismatch","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/label-content-name-mismatch","categories":["WCAG 2.1 Level A and AA rules"],"publisher_wcag":["2.5.3"],"techniques":[],"aria_attributes":[]},
+    {"id":"reflow-4x-zoom-scroll","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/reflow-4x-zoom-scroll","categories":["WCAG 2.1 Level A and AA rules"],"publisher_wcag":["1.4.10"],"techniques":["C32"],"aria_attributes":[],"pilot":{"canonical_test":"CTL-016","wcag":["1.4.10"],"description":"Looks for scrolling in two dimensions after zoom in the conditions described by BrowserStack.","remediation":"Allow content and controls to wrap. Replace fixed widths on ordinary content with responsive constraints and keep genuinely two-dimensional content in an appropriate local scrolling region.","retest":"Retest at the criterion’s equivalent dimensions. Use the page and complete the task, checking for clipped or missing content and use of any exception.","fixture":"reflow","other_sources":[],"status":"unverified"}},
+    {"id":"cognitive-captcha","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/cognitive-captcha","categories":["WCAG 2.2 Level A and AA rules"],"publisher_wcag":["3.3.8"],"techniques":[],"aria_attributes":[]},
+    {"id":"show-password","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/show-password","categories":["WCAG 2.2 Level A and AA rules"],"publisher_wcag":["3.3.8"],"techniques":[],"aria_attributes":[]},
+    {"id":"target-size","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/target-size","categories":["WCAG 2.2 Level A and AA rules"],"publisher_wcag":["2.5.8"],"techniques":[],"aria_attributes":[]},
+    {"id":"color-contrast-enhanced","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/color-contrast-enhanced","categories":["WCAG 2.0 Level AAA rules"],"publisher_wcag":["1.4.6"],"techniques":[],"aria_attributes":[]},
+    {"id":"identical-links-same-purpose","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/identical-links-same-purpose","categories":["WCAG 2.0 Level AAA rules"],"publisher_wcag":["2.4.9"],"techniques":["F84"],"aria_attributes":[]},
+    {"id":"meta-refresh-no-exceptions","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/meta-refresh-no-exceptions","categories":["WCAG 2.0 Level AAA rules"],"publisher_wcag":["2.2.4","3.2.5"],"techniques":[],"aria_attributes":[]},
+    {"id":"cognitive-captcha-enhanced","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/cognitive-captcha-enhanced","categories":["WCAG 2.2 Level AAA rules"],"publisher_wcag":["3.3.9"],"techniques":[],"aria_attributes":[]},
+    {"id":"accesskeys","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/accesskeys","categories":["Best Practices rules"],"publisher_wcag":["2.1.1","4.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-allowed-role","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-allowed-role","categories":["Best Practices rules"],"publisher_wcag":["1.3.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-dialog-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-dialog-name","categories":["Best Practices rules"],"publisher_wcag":["2.4.6","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-text","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-text","categories":["Best Practices rules"],"publisher_wcag":["1.3.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"aria-treeitem-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/aria-treeitem-name","categories":["Best Practices rules"],"publisher_wcag":["1.3.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"empty-heading","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/empty-heading","categories":["Best Practices rules"],"publisher_wcag":[],"techniques":["ARIA12","G130"],"aria_attributes":[]},
+    {"id":"focus-order-semantics","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/focus-order-semantics","categories":["Best Practices rules"],"publisher_wcag":["1.3.1","2.4.3"],"techniques":[],"aria_attributes":[]},
+    {"id":"frame-tested","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/frame-tested","categories":["Best Practices rules"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"heading-order-bp","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/heading-order-bp","categories":["Best Practices rules"],"publisher_wcag":[],"techniques":[],"aria_attributes":[]},
+    {"id":"hidden-content","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/hidden-content","categories":["Best Practices rules"],"publisher_wcag":["1.3.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"input-label-name-mismatch","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/input-label-name-mismatch","categories":["Best Practices rules"],"publisher_wcag":["2.5.3"],"techniques":[],"aria_attributes":[]},
+    {"id":"image-redundant-alt","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/image-redundant-alt","categories":["Best Practices rules"],"publisher_wcag":["1.1.1","1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"label-title-only","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/label-title-only","categories":["Best Practices rules"],"publisher_wcag":[],"techniques":[],"aria_attributes":[]},
+    {"id":"landmark-banner-is-top-level","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/landmark-banner-is-top-level","categories":["Best Practices rules"],"publisher_wcag":[],"techniques":[],"aria_attributes":[]},
+    {"id":"landmark-contentinfo-is-top-level","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/landmark-contentinfo-is-top-level","categories":["Best Practices rules"],"publisher_wcag":["1.3.1","2.4.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"landmark-main-is-top-level","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/landmark-main-is-top-level","categories":["Best Practices rules"],"publisher_wcag":["1.3.1","2.4.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"landmark-no-duplicate-banner","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/landmark-no-duplicate-banner","categories":["Best Practices rules"],"publisher_wcag":["1.3.1","2.4.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"landmark-no-duplicate-contentinfo","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/landmark-no-duplicate-contentinfo","categories":["Best Practices rules"],"publisher_wcag":["1.3.1","2.4.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"landmark-no-duplicate-main","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/landmark-no-duplicate-main","categories":["Best Practices rules"],"publisher_wcag":["1.3.1","2.4.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"landmark-one-main","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/landmark-one-main","categories":["Best Practices rules"],"publisher_wcag":["1.3.1","2.4.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"landmark-unique","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/landmark-unique","categories":["Best Practices rules"],"publisher_wcag":[],"techniques":[],"aria_attributes":[]},
+    {"id":"meaningful-sequence","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/meaningful-sequence","categories":["Best Practices rules"],"publisher_wcag":[],"techniques":["F49"],"aria_attributes":[]},
+    {"id":"meta-viewport-large","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/meta-viewport-large","categories":["Best Practices rules"],"publisher_wcag":["1.4.10","1.4.4"],"techniques":[],"aria_attributes":[]},
+    {"id":"page-has-heading-one","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/page-has-heading-one","categories":["Best Practices rules"],"publisher_wcag":["1.3.1","2.4.6"],"techniques":[],"aria_attributes":[]},
+    {"id":"presentation-role-conflict","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/presentation-role-conflict","categories":["Best Practices rules"],"publisher_wcag":[],"techniques":[],"aria_attributes":[]},
+    {"id":"region","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/region","categories":["Best Practices rules"],"publisher_wcag":[],"techniques":["ARIA11"],"aria_attributes":[]},
+    {"id":"required-fields-asterisk","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/required-fields-asterisk","categories":["Best Practices rules"],"publisher_wcag":["2.4.6","3.3.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"scope-attr-valid","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/scope-attr-valid","categories":["Best Practices rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"skip-link","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/skip-link","categories":["Best Practices rules"],"publisher_wcag":[],"techniques":["G1"],"aria_attributes":[]},
+    {"id":"tabindex","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/tabindex","categories":["Best Practices rules"],"publisher_wcag":[],"techniques":[],"aria_attributes":[]},
+    {"id":"table-duplicate-name","mode":"automated","url":"https://www.browserstack.com/docs/accessibility/rules/a11y-engine/table-duplicate-name","categories":["Best Practices rules"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"dropdown-unreachable","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/dropdown-unreachable","categories":["Keyboard"],"publisher_wcag":["2.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"focus-entirely-obscured","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/focus-entirely-obscured","categories":["Keyboard","Modals"],"publisher_wcag":["2.4.11"],"techniques":[],"aria_attributes":[]},
+    {"id":"focus-obscured-enhanced","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/focus-obscured-enhanced","categories":["Keyboard","Modals"],"publisher_wcag":["2.4.12"],"techniques":[],"aria_attributes":[]},
+    {"id":"hidden-element-getting-focus","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/hidden-element-getting-focus","categories":["Keyboard"],"publisher_wcag":["2.4.3"],"techniques":[],"aria_attributes":[]},
+    {"id":"keyboard-focus-visible","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/keyboard-focus-visible","categories":["Keyboard"],"publisher_wcag":["2.4.7"],"techniques":["G195"],"aria_attributes":[],"pilot":{"canonical_test":"CTL-095","wcag":["2.4.7"],"description":"Prompts a reviewer to judge whether keyboard focus is visually identifiable.","remediation":"Keep the browser’s focus indicator or supply a clearly visible replacement. Check component styles that remove outlines or allow the indicator to blend into the background.","retest":"Tab through the actual workflow in relevant themes and states and observe focus at every stop.","fixture":"focus","other_sources":[],"status":"unverified"}},
+    {"id":"keyboard-trap","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/keyboard-trap","categories":["Keyboard"],"publisher_wcag":["2.1.2"],"techniques":[],"aria_attributes":[],"pilot":{"canonical_test":"CTL-094","wcag":["2.1.2"],"description":"Supports checking whether keyboard focus can leave a component.","remediation":"Restore standard keyboard exit paths. For a modal, provide a reachable close action and return focus to a sensible location. If an exit needs a non-standard method, provide accessible instructions.","retest":"Enter and leave the component in both directions where appropriate. Exercise any modal, editor or popup in the states that could contain focus.","fixture":"keyboard","other_sources":[],"status":"unverified"}},
+    {"id":"new-window-launches-on-focus","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/new-window-launches-on-focus","categories":["Keyboard"],"publisher_wcag":["3.2.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"unreachable-via-keyboard","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/unreachable-via-keyboard","categories":["Keyboard"],"publisher_wcag":["2.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"error-association-incorrect","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/error-association-incorrect","categories":["Forms"],"publisher_wcag":["3.3.3"],"techniques":[],"aria_attributes":[]},
+    {"id":"error-identification-missing","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/error-identification-missing","categories":["Forms"],"publisher_wcag":["3.3.1"],"techniques":[],"aria_attributes":[],"pilot":{"canonical_test":"CTL-124","wcag":["3.3.1"],"description":"Supports checking whether detected input errors are identified and described in text.","remediation":"After validation, identify the affected field and explain the error in plain language. Use an inline message near the field and link to it from a summary when the form benefits from one.","retest":"Submit with representative errors and check that the message identifies the affected input and helps the person find it.","fixture":"error","other_sources":[],"status":"unverified"}},
+    {"id":"error-not-announced","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/error-not-announced","categories":["Forms"],"publisher_wcag":["3.3.1","4.1.3"],"techniques":["ARIA19"],"aria_attributes":[],"pilot":{"canonical_test":"CTL-123","wcag":["3.3.1","4.1.3"],"description":"Supports review of how assistive technologies receive form errors after validation.","remediation":"Associate each message with its field. Choose a suitable announcement or deliberate focus move for the validation pattern and avoid duplicate announcements.","retest":"Submit and correct the form using a supported screen reader. Record what it announces, when, and where focus moves.","fixture":"error","other_sources":[],"status":"unverified"}},
+    {"id":"error-prevention","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/error-prevention","categories":["Forms"],"publisher_wcag":["3.3.4"],"techniques":[],"aria_attributes":[]},
+    {"id":"error-suggestion","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/error-suggestion","categories":["Forms"],"publisher_wcag":["3.3.3"],"techniques":[],"aria_attributes":[]},
+    {"id":"field-not-required","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/field-not-required","categories":["Forms"],"publisher_wcag":["3.3.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"field-optional","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/field-optional","categories":["Forms"],"publisher_wcag":["3.3.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"form-landmark","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/form-landmark","categories":["Forms"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"inappropriate-group-label","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/inappropriate-group-label","categories":["Forms"],"publisher_wcag":["2.4.6"],"techniques":[],"aria_attributes":[]},
+    {"id":"incorrect-group","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/incorrect-group","categories":["Forms"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"label-not-descriptive","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/label-not-descriptive","categories":["Forms"],"publisher_wcag":["2.4.6"],"techniques":[],"aria_attributes":[]},
+    {"id":"label-not-persistent","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/label-not-persistent","categories":["Forms"],"publisher_wcag":["3.3.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"missing-group","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/missing-group","categories":["Forms"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"missing-group-label","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/missing-group-label","categories":["Forms"],"publisher_wcag":["3.3.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"name-inappropriate-multipart","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/name-inappropriate-multipart","categories":["Forms"],"publisher_wcag":["2.4.6"],"techniques":[],"aria_attributes":[]},
+    {"id":"name-missing-multipart","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/name-missing-multipart","categories":["Forms"],"publisher_wcag":["4.1.2"],"techniques":["F86"],"aria_attributes":[]},
+    {"id":"no-visible-label","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/no-visible-label","categories":["Forms"],"publisher_wcag":["3.3.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"undeclared-input","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/undeclared-input","categories":["Forms"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"visual-required-missing","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/visual-required-missing","categories":["Forms"],"publisher_wcag":["3.3.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"decorative-image","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/decorative-image","categories":["Images"],"publisher_wcag":["1.1.1","4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"images-of-text","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/images-of-text","categories":["Images"],"publisher_wcag":["1.4.5"],"techniques":["C30"],"aria_attributes":[]},
+    {"id":"inappropriate-alt","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/inappropriate-alt","categories":["Images"],"publisher_wcag":["1.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"inappropriate-alt-complex","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/inappropriate-alt-complex","categories":["Images"],"publisher_wcag":["1.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"inappropriate-long-alt","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/inappropriate-long-alt","categories":["Images"],"publisher_wcag":["1.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"no-alt","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/no-alt","categories":["Images"],"publisher_wcag":["1.1.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"role-required-image","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/role-required-image","categories":["Images"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"accessible-name-invalid","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/accessible-name-invalid","categories":["Interactive elements"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"accessible-role-invalid","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/accessible-role-invalid","categories":["Interactive elements"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"accessible-state-invalid","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/accessible-state-invalid","categories":["Interactive elements"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"heading-purpose","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/heading-purpose","categories":["Layout"],"publisher_wcag":["2.4.6"],"techniques":[],"aria_attributes":[]},
+    {"id":"incorrect-heading","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/incorrect-heading","categories":["Layout"],"publisher_wcag":["1.3.1"],"techniques":["ARIA12"],"aria_attributes":[]},
+    {"id":"incorrect-heading-level","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/incorrect-heading-level","categories":["Layout"],"publisher_wcag":[],"techniques":["ARIA12"],"aria_attributes":[]},
+    {"id":"incorrect-landmark-usage","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/incorrect-landmark-usage","categories":["Layout"],"publisher_wcag":["1.3.1"],"techniques":["ARIA11"],"aria_attributes":[]},
+    {"id":"incorrect-list","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/incorrect-list","categories":["Layout"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"missing-heading","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/missing-heading","categories":["Layout"],"publisher_wcag":["1.3.1"],"techniques":["ARIA12"],"aria_attributes":[]},
+    {"id":"missing-landmark-region","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/missing-landmark-region","categories":["Layout"],"publisher_wcag":["1.3.1"],"techniques":["ARIA11"],"aria_attributes":[]},
+    {"id":"missing-lang-attribute","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/missing-lang-attribute","categories":["Layout"],"publisher_wcag":["3.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"missing-list","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/missing-list","categories":["Layout"],"publisher_wcag":["1.3.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"unclear-page-title","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/unclear-page-title","categories":["Layout"],"publisher_wcag":["2.4.1"],"techniques":[],"aria_attributes":[]},
+    {"id":"meaningful-sequence-focus-order","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/meaningful-sequence-focus-order","categories":["Modals"],"publisher_wcag":["1.3.2"],"techniques":["C27"],"aria_attributes":[]},
+    {"id":"modal-accessible-name","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/modal-accessible-name","categories":["Modals"],"publisher_wcag":["4.1.2"],"techniques":["ARIA14","ARIA16"],"aria_attributes":[],"pilot":{"canonical_test":"CTL-172","wcag":["4.1.2"],"description":"Supports reviewing the accessible name exposed for a dialog.","remediation":"Give the dialog an accessible name that identifies its purpose. Reference a visible title with aria-labelledby when available. Otherwise supply an appropriate explicit name.","retest":"Open each dialog and inspect its computed name. Verify the announcement, including when the same component is reused for different purposes.","fixture":null,"other_sources":["https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"],"status":"unverified"}},
+    {"id":"modal-closure-with-esc","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/modal-closure-with-esc","categories":["Modals"],"publisher_wcag":["2.4.3"],"techniques":["G59"],"aria_attributes":[]},
+    {"id":"modal-exit-trap","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/modal-exit-trap","categories":["Modals"],"publisher_wcag":["2.1.2"],"techniques":["G21"],"aria_attributes":[]},
+    {"id":"modal-focus-on-closure","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/modal-focus-on-closure","categories":["Modals"],"publisher_wcag":["2.4.3"],"techniques":["F85","G59"],"aria_attributes":[]},
+    {"id":"modal-focus-trap","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/modal-focus-trap","categories":["Modals"],"publisher_wcag":["2.4.3"],"techniques":["G59"],"aria_attributes":[]},
+    {"id":"modal-initial-focus","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/modal-initial-focus","categories":["Modals"],"publisher_wcag":["2.4.3"],"techniques":["G59"],"aria_attributes":[]},
+    {"id":"modal-readability-outside","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/modal-readability-outside","categories":["Modals"],"publisher_wcag":["1.3.2"],"techniques":["G57"],"aria_attributes":[]},
+    {"id":"modal-role","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/modal-role","categories":["Modals"],"publisher_wcag":["4.1.2"],"techniques":[],"aria_attributes":[]},
+    {"id":"missing-element-orientation","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/missing-element-orientation","categories":["Responsiveness"],"publisher_wcag":["1.3.4"],"techniques":[],"aria_attributes":[]},
+    {"id":"resize-2x-zoom","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/resize-2x-zoom","categories":["Responsiveness"],"publisher_wcag":["1.4.4"],"techniques":["G142"],"aria_attributes":[]},
+    {"id":"incorrect-data-headers-cell","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/incorrect-data-headers-cell","categories":["Tables"],"publisher_wcag":["1.3.1"],"techniques":["F90","H43"],"aria_attributes":[]},
+    {"id":"incorrect-data-table","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/incorrect-data-table","categories":["Tables"],"publisher_wcag":["1.3.1"],"techniques":["H51"],"aria_attributes":[]},
+    {"id":"incorrect-header-data-association","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/incorrect-header-data-association","categories":["Tables"],"publisher_wcag":["1.3.1"],"techniques":["H43","H63"],"aria_attributes":[]},
+    {"id":"missing-semantic-data-table","mode":"assisted","url":"https://www.browserstack.com/docs/accessibility/rules/assisted-test/missing-semantic-data-table","categories":["Tables"],"publisher_wcag":["1.3.1"],"techniques":["H51"],"aria_attributes":[]}
+  ]
+}

@@ -33,6 +33,10 @@ Select tools according to evidenced coverage, implementation effort and the actu
 
 For actual execution and uncertainty use the [delivery framework](Accessibility_Test_Led_Delivery_Framework.md) and [AGENTS.md](AGENTS.md). A scan, mapping state or manual-plan entry cannot be converted to a product pass.
 
+## Versioned engine pilot
+
+The [engine comparison pilot](automation/Engine_Comparison_Pilot.md) and [alternative engine candidate matrix](automation/WCAG_2.2_Engine_Candidates.md) records trial observations and bounded candidate relationships. BrowserStack teams can consult the [Spectra rule catalogue](automation/Spectra_Rule_Catalogue.md) and [WCAG 2.2 candidate matrix](automation/WCAG_2.2_Spectra_Candidates.md). Apply the qualification rules above before using those candidates in the canonical test plan.
+
 ## A. Perception, presentation, and sensory independence
 
 | ID | Canonical test name | IBM Equal Access | Alfa | QualWeb | AccessLint | Cross-tool duplication evidence | Manual complement |
