@@ -1,0 +1,784 @@
+{
+  "run_date": "2026-12-10",
+  "chromium": "158.0.8127.0",
+  "playwright_viewport_css_px": [
+    320,
+    800
+  ],
+  "selection": "Includes only the named native rules or matching criterion notices. For contrast, IBM and Alfa entries isolate the fixture paragraph, and the QualWeb entry retains the page outcome and the target verdicts.",
+  "versions": {
+    "ibm_checker": "4.0.35",
+    "ibm_resolved_archive": {
+      "archive": "Latest Deployment (latest)",
+      "archiveVersion": "4.0.27",
+      "policies": [
+        "IBM_Accessibility"
+      ]
+    },
+    "alfa_rules": "0.121.0",
+    "alfa_act": "0.121.0",
+    "alfa_playwright": "0.84.5",
+    "qualweb_core": "0.10.0",
+    "qualweb_act": "0.8.6",
+    "html_codesniffer": "2.5.1",
+    "html_codesniffer_profile": "WCAG2AA"
+  },
+  "fixture_cases": [
+    {
+      "topic": "image",
+      "case": "pass",
+      "ibm": [
+        {
+          "rule": "img_alt_valid",
+          "reason": "pass",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]/body[1]/main[1]/section[1]/img[1]",
+            "aria": "/document[1]/main[1]/region[1]/img[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r2",
+          "outcome": "passed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R17",
+          "act": "23a2a8",
+          "outcome": "passed"
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+          "type": 3,
+          "id": "target"
+        },
+        {
+          "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+          "type": 3,
+          "id": "target"
+        }
+      ]
+    },
+    {
+      "topic": "image",
+      "case": "fail",
+      "ibm": [
+        {
+          "rule": "img_alt_valid",
+          "reason": "fail_no_alt",
+          "level": "violation",
+          "path": {
+            "dom": "/html[1]/body[1]/main[1]/section[1]/img[1]",
+            "aria": "/document[1]/main[1]/region[1]/img[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r2",
+          "outcome": "failed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R17",
+          "act": "23a2a8",
+          "outcome": "failed"
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+          "type": 1,
+          "id": "target"
+        },
+        {
+          "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+          "type": 3,
+          "id": "target"
+        }
+      ]
+    },
+    {
+      "topic": "image",
+      "case": "inapplicable",
+      "ibm": [],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r2",
+          "outcome": "inapplicable"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R17",
+          "act": "23a2a8",
+          "outcome": "inapplicable"
+        }
+      ],
+      "html_codesniffer": []
+    },
+    {
+      "topic": "link",
+      "case": "pass",
+      "ibm": [
+        {
+          "rule": "a_text_purpose",
+          "reason": "pass",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]/body[1]/main[1]/section[1]/a[1]",
+            "aria": "/document[1]/main[1]/region[1]/link[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r11",
+          "outcome": "passed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R12",
+          "act": "c487ae",
+          "outcome": "passed"
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+          "type": 3,
+          "id": "target"
+        }
+      ]
+    },
+    {
+      "topic": "link",
+      "case": "fail",
+      "ibm": [
+        {
+          "rule": "a_text_purpose",
+          "reason": "pass",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]/body[1]/main[1]/section[1]/a[1]",
+            "aria": "/document[1]/main[1]/region[1]/link[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r11",
+          "outcome": "failed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R12",
+          "act": "c487ae",
+          "outcome": "failed"
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+          "type": 3,
+          "id": "target"
+        }
+      ]
+    },
+    {
+      "topic": "link",
+      "case": "inapplicable",
+      "ibm": [],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r11",
+          "outcome": "inapplicable"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R12",
+          "act": "c487ae",
+          "outcome": "inapplicable"
+        }
+      ],
+      "html_codesniffer": []
+    },
+    {
+      "topic": "input",
+      "case": "pass",
+      "ibm": [
+        {
+          "rule": "input_label_exists",
+          "reason": "Pass_0",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]/body[1]/main[1]/section[1]/input[1]",
+            "aria": "/document[1]/main[1]/region[1]/textbox[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r8",
+          "outcome": "passed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R16",
+          "act": "e086e5",
+          "outcome": "passed"
+        }
+      ],
+      "html_codesniffer": []
+    },
+    {
+      "topic": "input",
+      "case": "fail",
+      "ibm": [
+        {
+          "rule": "input_label_exists",
+          "reason": "Fail_1",
+          "level": "violation",
+          "path": {
+            "dom": "/html[1]/body[1]/main[1]/section[1]/input[1]",
+            "aria": "/document[1]/main[1]/region[1]/textbox[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r8",
+          "outcome": "failed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R16",
+          "act": "e086e5",
+          "outcome": "failed"
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+          "type": 1,
+          "id": "target"
+        }
+      ]
+    },
+    {
+      "topic": "input",
+      "case": "inapplicable",
+      "ibm": [],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r8",
+          "outcome": "inapplicable"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R16",
+          "act": "e086e5",
+          "outcome": "inapplicable"
+        }
+      ],
+      "html_codesniffer": []
+    },
+    {
+      "topic": "contrast",
+      "case": "pass",
+      "ibm": [
+        {
+          "rule": "text_contrast_sufficient",
+          "reason": "pass",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]/body[1]/main[1]/section[1]/p[1]",
+            "aria": "/document[1]/main[1]/region[1]/paragraph[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r69",
+          "outcome": "passed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R37",
+          "act": "afw4f7",
+          "outcome": "passed",
+          "selected_target_verdicts": [
+            "passed"
+          ]
+        }
+      ],
+      "html_codesniffer": []
+    },
+    {
+      "topic": "contrast",
+      "case": "fail",
+      "ibm": [
+        {
+          "rule": "text_contrast_sufficient",
+          "reason": "fail_contrast",
+          "level": "violation",
+          "path": {
+            "dom": "/html[1]/body[1]/main[1]/section[1]/p[1]",
+            "aria": "/document[1]/main[1]/region[1]/paragraph[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r69",
+          "outcome": "failed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R37",
+          "act": "afw4f7",
+          "outcome": "failed",
+          "selected_target_verdicts": [
+            "failed"
+          ]
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+          "type": 1,
+          "id": "target"
+        }
+      ]
+    },
+    {
+      "topic": "contrast",
+      "case": "inapplicable",
+      "ibm": [],
+      "alfa": [],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R37",
+          "act": "afw4f7",
+          "outcome": "passed",
+          "selected_target_verdicts": []
+        }
+      ],
+      "html_codesniffer": []
+    },
+    {
+      "topic": "title",
+      "case": "pass",
+      "ibm": [
+        {
+          "rule": "page_title_exists",
+          "reason": "Pass_0",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]",
+            "aria": "/document[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r1",
+          "outcome": "passed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R1",
+          "act": "2779a5",
+          "outcome": "passed"
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle2.Guideline2_4.2_4_2.H25.2",
+          "type": 3,
+          "id": ""
+        }
+      ]
+    },
+    {
+      "topic": "title",
+      "case": "fail",
+      "ibm": [
+        {
+          "rule": "page_title_exists",
+          "reason": "Fail_3",
+          "level": "violation",
+          "path": {
+            "dom": "/html[1]",
+            "aria": "/document[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r1",
+          "outcome": "failed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R1",
+          "act": "2779a5",
+          "outcome": "failed"
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle2.Guideline2_4.2_4_2.H25.1.EmptyTitle",
+          "type": 1,
+          "id": ""
+        }
+      ]
+    },
+    {
+      "topic": "language",
+      "case": "pass",
+      "ibm": [
+        {
+          "rule": "html_lang_exists",
+          "reason": "Pass_0",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]",
+            "aria": "/document[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r4",
+          "outcome": "passed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R2",
+          "act": "b5c3f8",
+          "outcome": "passed"
+        }
+      ],
+      "html_codesniffer": []
+    },
+    {
+      "topic": "language",
+      "case": "fail",
+      "ibm": [
+        {
+          "rule": "html_lang_exists",
+          "reason": "Fail_3",
+          "level": "violation",
+          "path": {
+            "dom": "/html[1]",
+            "aria": "/document[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r4",
+          "outcome": "failed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R2",
+          "act": "b5c3f8",
+          "outcome": "failed"
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle3.Guideline3_1.3_1_1.H57.2",
+          "type": 1,
+          "id": ""
+        }
+      ]
+    },
+    {
+      "topic": "name",
+      "case": "pass",
+      "ibm": [
+        {
+          "rule": "input_label_exists",
+          "reason": "Pass_0",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]/body[1]/main[1]/section[1]/button[1]",
+            "aria": "/document[1]/main[1]/region[1]/button[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r12",
+          "outcome": "passed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R11",
+          "act": "97a4e1",
+          "outcome": "passed"
+        }
+      ],
+      "html_codesniffer": []
+    },
+    {
+      "topic": "name",
+      "case": "fail",
+      "ibm": [
+        {
+          "rule": "input_label_exists",
+          "reason": "Pass_0",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]/body[1]/main[1]/section[1]/button[1]",
+            "aria": "/document[1]/main[1]/region[1]/button[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r12",
+          "outcome": "failed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R11",
+          "act": "97a4e1",
+          "outcome": "failed"
+        }
+      ],
+      "html_codesniffer": []
+    },
+    {
+      "topic": "name",
+      "case": "inapplicable",
+      "ibm": [],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r12",
+          "outcome": "inapplicable"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R11",
+          "act": "97a4e1",
+          "outcome": "inapplicable"
+        }
+      ],
+      "html_codesniffer": []
+    },
+    {
+      "topic": "focus",
+      "case": "pass",
+      "ibm": [
+        {
+          "rule": "style_focus_visible",
+          "reason": "pass_focus_visible",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]/body[1]/main[1]/section[1]/button[1]",
+            "aria": "/document[1]/main[1]/region[1]/button[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r65",
+          "outcome": "passed"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R62",
+          "act": "oj04fd",
+          "outcome": "warning"
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle2.Guideline2_4.2_4_7.G149,G165,G195,C15,SCR31",
+          "type": 3
+        }
+      ]
+    },
+    {
+      "topic": "focus",
+      "case": "fail",
+      "ibm": [
+        {
+          "rule": "style_focus_visible",
+          "reason": "pass_focus_visible",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]/body[1]/main[1]/section[1]/button[1]",
+            "aria": "/document[1]/main[1]/region[1]/button[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r65",
+          "outcome": "cantTell"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R62",
+          "act": "oj04fd",
+          "outcome": "warning"
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle2.Guideline2_4.2_4_7.G149,G165,G195,C15,SCR31",
+          "type": 3
+        }
+      ]
+    },
+    {
+      "topic": "focus",
+      "case": "inapplicable",
+      "ibm": [],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r65",
+          "outcome": "inapplicable"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R62",
+          "act": "oj04fd",
+          "outcome": "inapplicable"
+        }
+      ],
+      "html_codesniffer": []
+    },
+    {
+      "topic": "reflow",
+      "case": "pass",
+      "ibm": [
+        {
+          "rule": "style_viewport_resizable",
+          "reason": "Pass_0",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]/head[1]/style[1]",
+            "aria": "/document[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r47",
+          "outcome": "inapplicable"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R14",
+          "act": "b4f0c3",
+          "outcome": "inapplicable"
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle1.Guideline1_4.1_4_10.C32,C31,C33,C38,SCR34,G206",
+          "type": 3
+        }
+      ]
+    },
+    {
+      "topic": "reflow",
+      "case": "fail",
+      "ibm": [
+        {
+          "rule": "style_viewport_resizable",
+          "reason": "Pass_0",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]/head[1]/style[1]",
+            "aria": "/document[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r47",
+          "outcome": "inapplicable"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R14",
+          "act": "b4f0c3",
+          "outcome": "inapplicable"
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle1.Guideline1_4.1_4_10.C32,C31,C33,C38,SCR34,G206",
+          "type": 3
+        }
+      ]
+    },
+    {
+      "topic": "reflow",
+      "case": "inapplicable",
+      "ibm": [
+        {
+          "rule": "style_viewport_resizable",
+          "reason": "Pass_0",
+          "level": "pass",
+          "path": {
+            "dom": "/html[1]/head[1]/style[1]",
+            "aria": "/document[1]"
+          }
+        }
+      ],
+      "alfa": [
+        {
+          "id": "https://alfa.siteimprove.com/rules/sia-r47",
+          "outcome": "inapplicable"
+        }
+      ],
+      "qualweb": [
+        {
+          "id": "QW-ACT-R14",
+          "act": "b4f0c3",
+          "outcome": "inapplicable"
+        }
+      ],
+      "html_codesniffer": [
+        {
+          "code": "WCAG2AA.Principle1.Guideline1_4.1_4_10.C32,C31,C33,C38,SCR34,G206",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}

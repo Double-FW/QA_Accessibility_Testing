@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engine mapping fixture</title>
+<style>
+  body { margin: 1rem; font: 1rem/1.5 system-ui, sans-serif; color: #171717; background: #fff; }
+  input, button { font: inherit; }
+</style>
+<main>
+  <h1>Engine mapping fixture</h1>
+  <p id="fixture-state"></p>
+  <section id="fixture" aria-label="Test case"></section>
+</main>
+<script>
+  const params = new URLSearchParams(location.search);
+  const topic = params.get('topic');
+  const variant = params.get('case');
+  const fixture = document.querySelector('#fixture');
+  const image = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2248%22 height=%2248%22%3E%3Ccircle cx=%2224%22 cy=%2224%22 r=%2218%22 fill=%22teal%22/%3E%3C/svg%3E';
+
+  const variants = {
+    image: [
+      `<img id="target" src="${image}" alt="Teal circle">`,
+      `<img id="target" src="${image}">`
+    ],
+    link: [
+      '<a id="target" href="#destination">Order details</a><p id="destination">Your order details.</p>',
+      '<a id="target" href="#destination"><span aria-hidden="true">→</span></a><p id="destination">Your order details.</p>'
+    ],
+    input: [
+      '<label for="target">Search term</label> <input id="target" type="text">',
+      '<input id="target" type="text">'
+    ],
+    contrast: [
+      '<p id="target" style="color:#171717;background:#fff">An order update is available.</p>',
+      '<p id="target" style="color:#aaa;background:#fff">An order update is available.</p>'
+    ]
+  };
+
+  if (['image', 'link', 'input', 'contrast', 'title', 'language'].includes(topic) &&
+      ['pass', 'fail', 'inapplicable'].includes(variant)) {
+    document.querySelector('#fixture-state').textContent = topic + ' / ' + variant;
+    if (variant === 'inapplicable') {
+      fixture.textContent = 'This sample omits the selected target where the assertion allows it.';
+    } else if (topic === 'title') {
+      document.title = variant === 'pass' ? 'Engine mapping fixture' : '';
+    } else if (topic === 'language') {
+      if (variant === 'fail') document.documentElement.removeAttribute('lang');
+    } else {
+      fixture.innerHTML = variants[topic][variant === 'pass' ? 0 : 1];
+    }
+    fixture.dataset.ready = 'true';
+  } else {
+    document.querySelector('#fixture-state').textContent =
+      'Choose a topic and case, for example ?topic=image&case=fail.';
+  }
+</script>
+</html>
