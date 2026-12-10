@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Structure and language fixture</title>
+<main>
+  <p id="fixture-state">Choose a topic and case, for example ?topic=heading&amp;case=fail.</p>
+  <div id="fixture"></div>
+</main>
+<script>
+  const params = new URLSearchParams(location.search);
+  const topic = params.get('topic');
+  const variant = params.get('case');
+  const fixture = document.querySelector('#fixture');
+
+  const headerTable = (label, headerReference) => `
+    <table><caption>Stock levels</caption>
+    <thead><tr>${label}</tr></thead>
+    <tbody><tr><td${headerReference}>12</td></tr><tr><td>18</td></tr></tbody>
+    </table>`;
+
+  const variants = {
+    heading: ['<h1 id="target">Order history</h1>', '<h1 id="target"></h1>'],
+    hierarchy: ['<h1>Orders</h1><h2 id="target">Recent orders</h2>', '<h1>Orders</h1><h4 id="target">Recent orders</h4>'],
+    list: ['<ul><li id="target">Apple</li></ul>', '<div><li id="target">Apple</li></div>'],
+    'aria-list': [
+      '<div role="list"><div id="target" role="listitem">Apple</div></div>',
+      '<div><div id="target" role="listitem">Apple</div></div>'
+    ],
+    'table-header': [
+      headerTable('<th id="quantity" scope="col">Quantity</th>', ''),
+      headerTable('<td id="quantity">Quantity</td>', '')
+    ],
+    'table-reference': [
+      headerTable('<th id="quantity" scope="col">Quantity</th>', ' headers="quantity"'),
+      headerTable('<th id="quantity" scope="col">Quantity</th>', ' headers="missing"')
+    ],
+    'inline-language': [
+      '<p>A common greeting is <span id="target" lang="fr">Bonjour</span>.</p>',
+      '<p>A common greeting is <span id="target" lang="zzzz_123">Bonjour</span>.</p>'
+    ]
+  };
+
+  if (Object.hasOwn(variants, topic) && ['pass', 'fail', 'inapplicable'].includes(variant)) {
+    document.querySelector('#fixture-state').textContent = topic + ' / ' + variant;
+    if (variant === 'inapplicable') {
+      fixture.textContent = 'The target for this check is absent.';
+    } else {
+      fixture.innerHTML = variants[topic][variant === 'pass' ? 0 : 1];
+    }
+  }
+</script>
+</html>
