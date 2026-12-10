@@ -35,7 +35,9 @@ For actual execution and uncertainty use the [delivery framework](Accessibility_
 
 ## Versioned engine pilot
 
-The [engine comparison pilot](automation/Engine_Comparison_Pilot.md) and [alternative engine candidate matrix](automation/WCAG_2.2_Engine_Candidates.md) records trial observations and bounded candidate relationships. BrowserStack teams can consult the [Spectra rule catalogue](automation/Spectra_Rule_Catalogue.md) and [WCAG 2.2 candidate matrix](automation/WCAG_2.2_Spectra_Candidates.md). Apply the qualification rules above before using those candidates in the canonical test plan.
+The [engine comparison pilot](automation/Engine_Comparison_Pilot.md) and [alternative engine candidate matrix](automation/WCAG_2.2_Engine_Candidates.md) record trial observations and bounded candidate relationships. BrowserStack teams can consult the [Spectra rule catalogue](automation/Spectra_Rule_Catalogue.md) and [WCAG 2.2 candidate matrix](automation/WCAG_2.2_Spectra_Candidates.md). Apply the qualification rules above before using those candidates in the canonical test plan.
+
+Use the [fixture-qualified mappings](automation/Engine_Mapping_Validation.md) for scoped partial evidence across IBM Equal Access, Alfa, QualWeb and HTML_CodeSniffer. Preserve the planning labels below for the broader user outcomes and assess the named manual follow-up.
 
 ## A. Perception, presentation, and sensory independence
 

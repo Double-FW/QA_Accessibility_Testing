@@ -28,6 +28,8 @@ Alfa and QualWeb produced evidence for the named assertion on these fixtures. Fo
 | [4.1.2 Name, Role, Value](https://www.w3.org/TR/WCAG22/#name-role-value) | See the observed button-name comparison above. | Check the rest of the component’s name, role, states, values and change notifications as applicable. |
 | [4.1.3 Status Messages](https://www.w3.org/TR/WCAG22/#status-messages) | Spectra [`error-not-announced`](https://www.browserstack.com/docs/accessibility/rules/assisted-test/error-not-announced) is an assisted candidate for applicable messages. | Use **CTL-123** or **CTL-151** as applicable and record the assistive-technology announcement, timing and focus behaviour. |
 
+See the [fixture-qualified mappings](Engine_Mapping_Validation.md) for the expanded 25-state run and its precise results.
+
 ## Extending the comparison
 
 Use [Open Scans’ ACT laboratory](https://github.com/mgifford/open-scans/tree/main/act-lab) and its [rule mappings](https://github.com/mgifford/open-scans/blob/main/scanner/data/act-mapping.json) as leads. Check the supplied rule ID, version and scope in the upstream engine. The map includes evidence at different versions, so retain its provenance and run the target profile on comparable fixtures before qualifying an outcome. Use the [W3C ACT implementation reports](https://www.w3.org/WAI/standards-guidelines/act/implementations/) for published implementation evidence.

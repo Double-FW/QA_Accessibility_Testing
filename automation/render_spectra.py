@@ -129,7 +129,8 @@ def alternative_matrix(data, standards):
         "Select a criterion and inspect the native check. These are documented relationships for review. "
         "Confirm the rule’s actual assertion, applicability, version and remaining procedure before using it in a test plan. "
         "An empty cell indicates no relationship from these sources. See the "
-        "[engine comparison pilot](Engine_Comparison_Pilot.md) for fixture observations and the "
+        "[mapping validation register](Engine_Mapping_Validation.md) for the fixture-qualified subset, the "
+        "[engine comparison pilot](Engine_Comparison_Pilot.md) for the original baseline and the "
         "[Spectra matrix](WCAG_2.2_Spectra_Candidates.md) for BrowserStack.", "",
         f"- **IBM Equal Access.** Rule declarations that explicitly reference the `WCAG_2_2` ruleset "
         f"at [the pinned source revision]({ibm_source}). Check the deployed archive, selected policy "
