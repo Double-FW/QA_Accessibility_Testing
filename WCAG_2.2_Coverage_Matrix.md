@@ -4,6 +4,8 @@
 
 This matrix describes the potential evidence supplied by the [Accessibility QA axe-core and keyboard test plan](Accessibility_QA_Axe_Core_Keyboard_Test_Plan.md). It assesses the plan's defined activities, not a product, test execution or conformance outcome. It uses the [W3C WCAG 2.2 Recommendation](https://www.w3.org/TR/WCAG22/) for criterion numbering, exact titles and levels. Criterion 4.1.1 Parsing is obsolete and removed from WCAG 2.2 and is therefore not included as an active A/AA criterion.
 
+For a different web testing engine, use the [Spectra candidate matrix](automation/WCAG_2.2_Spectra_Candidates.md) or [alternative engine candidate matrix](automation/WCAG_2.2_Engine_Candidates.md). Check the selected rules and retained evidence against the [assurance framework](Accessibility_Assurance_Framework_and_Execution_Model.md#select-an-automation-profile). The classifications below apply to the axe-core and keyboard plan.
+
 ## Methodology and coverage classifications
 
 Each row is a conservative judgement of how much the plan's stated procedures and rule profiles address the criterion, assuming they are properly configured and carried out in relevant states. Coverage describes the design of this plan, not a measured percentage or a result. If the relevant activity is not performed, cannot run, is not applicable, is blocked or lacks evidence, report its actual result under the plan's status model; the matrix classification does not change that result. Where uncertain, use the lower category.

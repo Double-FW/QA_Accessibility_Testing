@@ -8,6 +8,8 @@ The baseline contains **90 distinct rules: 63 from the pinned engine's main WCAG
 
 WCAG 2.2 A and AA are the conformance reference. Best practices remain explicit recommendations. Experimental checks are separate from the baseline and require validation and human review. Passing this plan does not establish complete WCAG conformance or an inclusive experience for every user.
 
+For BrowserStack or other web testing engines, use the [automation profile selection guidance](Accessibility_Assurance_Framework_and_Execution_Model.md#select-an-automation-profile) to plan the scanning stage and retain the applicable keyboard and focus follow-up.
+
 ## Navigation
 
 - [Assessment protocol](#assessment-protocol)

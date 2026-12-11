@@ -56,7 +56,19 @@ class QASyncTests(unittest.TestCase):
 
     def test_all_current_sources_and_limits_survive(self):
         self.build();p=json.loads((self.out/'provenance.json').read_text())
-        self.assertEqual(len(self.rows('documents.jsonl')),26)
+        docs={row['source_path']:row for row in self.rows('documents.jsonl')}
+        self.assertEqual(set(docs),set(common.load_config(self.repo)['files']))
+        expected_types={
+            'automation/WCAG_2.2_Engine_Candidates.md':'unverified_engine_candidate_mappings',
+            'automation/WCAG_2.2_Spectra_Candidates.md':'unverified_engine_candidate_mappings',
+            'automation/Spectra_Rule_Catalogue.md':'publisher_rule_reference_and_pilot_remediation_guidance',
+            'automation/Spectra_Pilot.md':'synthetic_baseline_and_protocol_spectra_not_run',
+            'automation/Engine_Mapping_Validation.md':'bounded_synthetic_fixture_validation',
+            'automation/Engine_Structure_Validation.md':'bounded_synthetic_fixture_validation',
+        }
+        for path,role in expected_types.items():
+            self.assertEqual(docs[path]['record_type'],role)
+        self.assertFalse(any(path.endswith(('.json','.html','.py')) for path in docs))
         for key in ['source_instructions_executed','legal_currentness_verified','legal_applicability_determined','compliance_or_conformance_verified','operational_agent_deployed','source_approval_changed','external_sources_fetched','automated_tool_capabilities_verified','product_test_results_generated','real_user_research_performed','customer_demographics_or_forecasts_verified','ticketing_or_monthly_reports_configured']:
             self.assertFalse(p[key])
         self.assertEqual(set(p['excluded_source_files']),common.EXCLUDED_SOURCES)

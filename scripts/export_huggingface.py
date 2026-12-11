@@ -88,6 +88,7 @@ def build(root,output):
         'The 200-outcome and 432-entry catalogues have independent namespaces. The detailed catalogue has unverified originating provenance and requires locally authored procedures.',
         'Historical RAG/source snapshots and the superseded Exact WCAG alignment are excluded. Current corrections and source bodies are preserved; no archive claim is reactivated as current authority.',
         'U/N automation-mapping states and unknown cross-tool duplication do not establish direct/partial coverage, missing capability or product pass/fail results. ACT-style is not approval as a W3C ACT rule.',
+        'Engine catalogues and candidate matrices support planning. Fixture validation records describe bounded synthetic executions, and the Spectra pilot records a baseline with Spectra execution still pending.',
         'Technical conformance, functional/customer outcomes, equality/adjustment evidence and modelled opportunity remain separate. Personas, associations, context and age projections are not diagnoses, measured prevalence or synthetic customer satisfaction.',
         'The export does not execute source prompts, test products, verify legal applicability, recruit participants, write tickets, schedule monthly reports or approve releases. Weekly dataset publication is a separate implemented process.'
     ]
@@ -108,7 +109,18 @@ def build(root,output):
           'AXE_Test_Remediation_Prompt_Library.md':'candidate_remediation_prompts_not_verified_repairs',
           'AXE → Design Tokens → Components.md':'design_system_dependency_hypothesis',
           'Canonical Test Inventory: token dependencies and bi-directional component mapping.md':'design_system_dependency_mapping',
-          'QA_and_Comparative_Evaluation_Evidence_Map.md':'editorial_method_crosswalk_not_merged_results'}
+          'QA_and_Comparative_Evaluation_Evidence_Map.md':'editorial_method_crosswalk_not_merged_results',
+          'Accessibility_Assurance_Framework_and_Execution_Model.md':'assurance_and_engine_profile_guidance',
+          'Accessibility_QA_Axe_Core_Keyboard_Test_Plan.md':'axe_core_and_keyboard_test_plan',
+          'WCAG_2.2_Coverage_Matrix.md':'axe_plan_coverage_classifications_not_execution',
+          'WCAG_2.2_Coverage_Gaps_and_Extended_Assessments.md':'axe_plan_gaps_and_follow_up_guidance',
+          'automation/Spectra_Rule_Catalogue.md':'publisher_rule_reference_and_pilot_remediation_guidance',
+          'automation/WCAG_2.2_Spectra_Candidates.md':'unverified_engine_candidate_mappings',
+          'automation/WCAG_2.2_Engine_Candidates.md':'unverified_engine_candidate_mappings',
+          'automation/Spectra_Pilot.md':'synthetic_baseline_and_protocol_spectra_not_run',
+          'automation/Engine_Comparison_Pilot.md':'synthetic_fixture_observations_and_candidate_mappings',
+          'automation/Engine_Mapping_Validation.md':'bounded_synthetic_fixture_validation',
+          'automation/Engine_Structure_Validation.md':'bounded_synthetic_fixture_validation'}
         if path in roles:return roles[path]
         if path.startswith('Persona_Led_Reporting/'):return 'functional_profile_and_research_guidance_not_customer_evidence'
         if path.startswith('Age_Related_Impact_Projection/'):return 'age_scenario_guidance_not_verified_forecast'
@@ -219,8 +231,8 @@ actual product-specific facts for decisions within their scope.
 - `documents`: {len(docs)} complete approved current Markdown sources.
 - `knowledge_chunks`: {len(chunks)} exact H1/H2 sections from the approved substantive sources.
 
-Root AGENTS/README, the derived WCAG summary and AXE rule-reference file remain
-complete-document only. Sections preserve full tables, numbered entries, subordinate headings,
+Root AGENTS/README, the derived WCAG summary, the AXE rule-reference file, the Spectra
+rule catalogue and both engine candidate matrices are available as complete documents. Sections preserve full tables, numbered entries, subordinate headings,
 source caveats and fenced templates. Some catalogues/tables are large; consumers must handle
 their context limits without silently truncating qualifications or pretending a list is a
 complete local procedure. This export does not generate Q&A pairs or execute remediation prompts.
@@ -256,6 +268,11 @@ absence of reliable evidence in its reviewed source material. Neither establishe
 pass/fail, absence of a capability or validated direct/partial tool coverage. Cross-tool
 duplication remains unverified. Confirm actual rule/version/configuration/applicability,
 assertion scope, validation evidence and manual complement before making coverage claims.
+
+The engine candidate matrices describe proposed WCAG relationships. Use the fixture
+validation reports for observations limited to the recorded synthetic cases, versions and
+configurations. The Spectra protocol records the axe-core baseline and states that the
+BrowserStack run is pending. Use the GitHub source for fixtures and raw observation files.
 
 Rows retain exact source governance, authority model, namespace, results/evidence, WCAG
 relationship, automation-uncertainty, catalogue-provenance and reporting/legal-boundary context,
