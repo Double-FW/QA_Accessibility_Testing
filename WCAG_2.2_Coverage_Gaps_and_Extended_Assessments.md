@@ -8,6 +8,8 @@ Use this document as the authoritative register **for the outstanding assessment
 
 This is a starting register, not a completed product-specific audit, a guaranteed exhaustive catalogue of every implementation or a replacement for a full audit methodology. All 55 active Level A and AA criteria appear below because even a Direct or Substantial Coverage classification does not establish a complete criterion assessment. WCAG 4.1.1 Parsing was removed from WCAG 2.2 and is not an active criterion. Applicability, technology, scope, and valid exceptions must be assessed for each product; a criterion is not inapplicable merely because the first-stage plan does not cover it.
 
+For a different web testing engine, start with the [automation profiles](Accessibility_Assurance_Framework_and_Execution_Model.md#select-an-automation-profile) and determine which gaps remain for the selected rules, environment and product scope. Rule mappings and fixture observations inform that assessment.
+
 ## How to use the register
 
 1. Define the product, pages, complete processes, components and states, platform, environments, accessibility-supported technologies and audit purpose. Identify applicable criteria and legitimate exceptions; record exclusions and their rationale.

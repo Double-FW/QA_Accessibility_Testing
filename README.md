@@ -306,6 +306,30 @@ task_routing:
       - "Automated-to-Manual Cross-Reference for the Canonical Accessibility Tests.md"
       - "AXE_and _Test_Inventory_Alignment.md"
 
+  - task: "select_web_automation_engine"
+    read_first:
+      - "Accessibility_Assurance_Framework_and_Execution_Model.md"
+    read_next:
+      - "Accessibility_QA_Axe_Core_Keyboard_Test_Plan.md"
+      - "automation/WCAG_2.2_Spectra_Candidates.md"
+      - "automation/WCAG_2.2_Engine_Candidates.md"
+
+  - task: "find_spectra_rule_and_remediation"
+    read_first:
+      - "automation/Spectra_Rule_Catalogue.md"
+    read_next:
+      - "automation/Spectra_Pilot.md"
+      - "Canonical_WCAG_AA_Relationship_Register.md"
+
+  - task: "verify_engine_mapping_evidence"
+    read_first:
+      - "Automated-to-Manual Cross-Reference for the Canonical Accessibility Tests.md"
+    read_next:
+      - "automation/Engine_Mapping_Validation.md"
+      - "automation/Engine_Structure_Validation.md"
+      - "automation/Spectra_Pilot.md"
+      - "WCAG_2.2_Coverage_Gaps_and_Extended_Assessments.md"
+
   - task: "understand_axe_result"
     read_first:
       - "AXE_Test_AA_Rule_Descriptions.md"
@@ -543,7 +567,22 @@ When used correctly, it supports evidence-based QA, safe remediation planning, a
   "automation_layers": [
     "AXE_Test_AA_Rule_Descriptions.md",
     "AXE_and _Test_Inventory_Alignment.md",
-    "Automated-to-Manual Cross-Reference for the Canonical Accessibility Tests.md"
+    "Automated-to-Manual Cross-Reference for the Canonical Accessibility Tests.md",
+    "automation/Spectra_Rule_Catalogue.md",
+    "automation/WCAG_2.2_Spectra_Candidates.md",
+    "automation/WCAG_2.2_Engine_Candidates.md"
+  ],
+  "automation_profile_guidance": [
+    "Accessibility_Assurance_Framework_and_Execution_Model.md",
+    "Accessibility_QA_Axe_Core_Keyboard_Test_Plan.md",
+    "WCAG_2.2_Coverage_Matrix.md",
+    "WCAG_2.2_Coverage_Gaps_and_Extended_Assessments.md"
+  ],
+  "automation_fixture_validation": [
+    "automation/Engine_Comparison_Pilot.md",
+    "automation/Engine_Mapping_Validation.md",
+    "automation/Engine_Structure_Validation.md",
+    "automation/Spectra_Pilot.md"
   ],
   "remediation_layer": [
     "AXE_Test_Remediation_Prompt_Library.md"
