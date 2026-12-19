@@ -11,6 +11,10 @@ source_file_count: 17
 
 # QA Accessibility Testing: RAG reference
 
+## Current design reference — 19 December 2026
+
+For present-day design outcome guidance, review [Design Thinking: service outcomes (IDSO)](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/outcome-framework/service-outcomes.md). Design Thinking is draft for review, not production approved. The historical source bodies, original references and pinned source hashes below are unchanged; use this note for current routing rather than treating old links as current guidance. This change does not establish compliance or observed outcomes.
+
 This reference contains the complete UTF-8 content of every tracked file in the inspected repository snapshot, including principles, policies, techniques, methods, tests, examples, references and supporting files. No source body has been abridged. Original bytes are also retained under `Sources/`; the coverage register records every blob and byte count. Attribution and rights notices remain part of the source, including any differing file-level notices.
 
 ## Current corrections — 16 November 2026
