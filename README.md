@@ -624,3 +624,7 @@ Double FW Ltd is a UK accessibility and inclusive design consultancy. It helps o
 ## Agentic experience guidance
 
 For delegated actions, affected people, recovery and comparable outcomes within accessibility test planning, use the [LGIR+S Agentic Experience Principles](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles) to consider legibility, governance, interpretation, robustness and satisfactory outcomes. LGIR+S is an editorial draft. Evaluate its relevance and outcomes with people affected by the experience.
+
+## Human-readable canonical test selection
+
+Use the [canonical test selection catalogue](Canonical_Test_Selection_Catalogue.md) for a grouped, linked overview of the canonical outcomes and exact relationship categories. It is a navigation view, not an independent RAG or dataset source, or a test result.

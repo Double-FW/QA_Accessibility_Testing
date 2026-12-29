@@ -122,3 +122,7 @@ Strongly recommend owned project-system tickets and monthly backlog reporting. W
 ## Agentic experience
 
 For delegated actions, affected people, recovery and comparable outcomes within accessibility test planning, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. For an agentic journey, select relevant LGIR+S criteria alongside applicable QA tests. Record actual product evidence, untested areas and participant research separately, preserving canonical QA identities and coverage classifications. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
+
+## Canonical test selection navigation
+
+Start with the [canonical test selection catalogue](Canonical_Test_Selection_Catalogue.md) when selecting an outcome. Resolve the full canonical test and relationship register at the pinned revision; the view adds no new test authority or ingestion eligibility. Run `python scripts/render_test_selection_catalogue.py --check` after source changes.
