@@ -2,7 +2,7 @@
 
 Read the [current corrections below](#current-corrections--16-november-2026) before using the historical snapshot.
 
-Start with [QA, testing and evaluation activities and prompts](QA_Testing_and_Evaluation_Activities_and_Prompts.md) for 12 activities and 24 example prompts. Attach [RAG reference](RAG_Reference.md) when using a prompt. Consult [Source coverage](Source_Coverage.md) for the pinned revision, complete inventory, hashes and heading lookup. `Sources/` contains every original repository file with its directory structure and rights notices.
+Start with [QA, testing and evaluation activities and prompts](QA_Testing_and_Evaluation_Activities_and_Prompts.md) for 12 activities and 24 example prompts. Attach [RAG reference](RAG_Reference.md) when using a prompt. Consult [Source coverage](Source_Coverage.md) for the pinned revision, complete inventory, hashes and heading lookup. Every original file is available at the [pinned source revision](https://github.com/Double-FW/QA_Accessibility_Testing/tree/2245678da0fa140fca54c059d6501879c8e95071), with its directory structure and rights notices. The [complete pre-migration pack](https://github.com/Double-FW/QA_Accessibility_Testing/tree/1497c57e0c8555b9d7f01c6675dea1fd7061ac51/QA_RAG_and_Prompts) remains available in Git history. The redundant local source-copy directory has been removed.
 
 Snapshot: `2245678da0fa140fca54c059d6501879c8e95071` · Prepared 8 November 2026. This is a downloadable QA/evaluation resource pack; it does not change the GitHub repository or run the proposed evaluations.
 

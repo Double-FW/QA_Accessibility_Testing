@@ -5,7 +5,7 @@ Snapshot commit: `2245678da0fa140fca54c059d6501879c8e95071`
 Retrieved: 8 November 2026  
 Coverage: **17/17 tracked files; 638,740 original UTF-8 bytes retained.**
 
-Every file in the recursive repository inventory was fetched by its blob SHA. Every preserved source was checked against the inventory byte count and Git blob hash. Source bodies are complete; the RAG adds navigation and provenance and resolves recognised inline source links. All source files are also included separately without content edits. No branches, issues, pull requests, history, submodules or external linked materials are claimed as part of this snapshot. The inventory reported no truncation and contained only regular text-file blobs and directories.
+Every file in the recursive repository inventory was fetched by its blob SHA. Every preserved source was checked against the inventory byte count and Git blob hash. Source bodies are complete; the RAG adds navigation and provenance and resolves recognised inline source links. All original source files are available at the [pinned source revision](https://github.com/Double-FW/QA_Accessibility_Testing/tree/2245678da0fa140fca54c059d6501879c8e95071); the [complete pre-migration pack](https://github.com/Double-FW/QA_Accessibility_Testing/tree/1497c57e0c8555b9d7f01c6675dea1fd7061ac51/QA_RAG_and_Prompts) preserves the previous directory layout. No branches, issues, pull requests, history, submodules or external linked materials are claimed as part of this snapshot. The inventory reported no truncation and contained only regular text-file blobs and directories.
 
 | Source ID | File at pinned revision | Role | Original bytes | Blob SHA |
 | --- | --- | --- | ---: | --- |
